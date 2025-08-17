@@ -63,6 +63,7 @@
 * 🔗 [LinkedIn](https://linkedin.com/in/shayanjl)
 * 📅 [Prenota un incontro](https://calendly.com/shayanjl)
 * 🔗 [WhatsApp](https://wa.me/message/OM3DBDI2O44DB1)
+* 🔗 [Orcid](https://orcid.org/0009-0005-3909-2920)
 * 📍 Basato a Novara, Italia e Dublino, Irlanda
 
 ---
