@@ -65,6 +65,7 @@
 * 🔗 [لینکدین](https://linkedin.com/in/shayanjl)
 * 📅 [رزرو جلسه](https://calendly.com/shayanjl)
 * 🔗 [واتساپ](https://wa.me/message/OM3DBDI2O44DB1)
+* 🔗 [آرکید](https://orcid.org/0000-0002-1825-0097)
 * 📍 مستقر در نووارا، ایتالیا و دوبلین، ایرلند
 
 ---
